@@ -1,0 +1,153 @@
+id,fecha,clinica,direccion,latitud,longitud,tecnico,tipo_reparacion,duracion_min,prioridad,tiempo_traslado_estimado_min,tiempo_traslado_real_min,duracion_total_ruta_min
+e5ae999a-7218-4411-beae-67867eb1c3c9,2026-11-02,Dental Chamberí,"Calle Eloy Gonzalo 17, Madrid",40.435362,-3.703873,Carlos Ruiz,Mantenimiento sillón,42,Normal,16,13,55
+921d914d-4aed-40ce-bbe8-3d565983b5f6,2026-11-02,OdontoExpert,"Calle Princesa 25, Madrid",40.429864,-3.716195,Carlos Ruiz,Cambio turbina,46,Normal,11,12,58
+54a40d4c-c0a1-4ae2-b24b-1acbd1d3358d,2026-11-02,Sonríe Dental,"Calle Alcalá 200, Madrid",40.428622,-3.658171,Marta López,Revisión compresor,30,Normal,31,34,64
+4c0cf66e-34cf-4712-94ee-08f2fffc17c4,2026-11-02,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.43639,-3.813585,Marta López,Instalación RX digital,88,Normal,16,22,110
+ddc869a8-ecf0-4b8b-9aca-4b7e172505eb,2026-11-02,OdontoExpert,"Calle Princesa 25, Madrid",40.429208,-3.715682,Marta López,Revisión compresor,39,Normal,34,31,70
+289cac32-2240-4966-bf29-de7c544f92ed,2026-11-02,OdontoPlus Leganés,"Calle Real 50, Leganés",40.329466,-3.764479,Javier García,Revisión compresor,32,Normal,15,17,49
+15371338-c06c-4dca-90e2-1e41fe139225,2026-11-02,Clínica DentaVida,"Paseo de la Castellana 95, Madrid",40.451681,-3.691193,Javier García,Cambio lámpara LED,31,Normal,32,33,64
+e84adea5-d66e-47ff-afd8-5bb887b400f5,2026-11-02,OdontoSalud Retiro,"Calle Ibiza 35, Madrid",40.420849,-3.67392,Javier García,Cambio turbina,45,Normal,25,25,70
+7f2be568-2a10-4a90-8cee-5b96467c7063,2026-11-02,Clínica Argüelles,"Calle Marqués de Urquijo 12, Madrid",40.430265,-3.715347,Ana Fernández,Mantenimiento sillón,36,Urgente,35,38,74
+920ad4bd-0cb1-4f28-adda-e81fe92cb2da,2026-11-02,Clínica Sonrisa Plus,"Av. de América 23, Madrid",40.436571,-3.669441,Ana Fernández,Instalación RX digital,91,Normal,35,44,135
+0e4510f0-fb70-4260-b47a-399188f1a8a1,2026-11-03,OdontoPlus Leganés,"Calle Real 50, Leganés",40.326364,-3.765812,Carlos Ruiz,Instalación RX digital,92,Urgente,18,28,120
+caa28203-85e4-4ce2-81a0-6fd69cdc7477,2026-11-03,Denti Salud Vallecas,"Av. de la Albufera 100, Madrid",40.396539,-3.659616,Carlos Ruiz,Cambio turbina,44,Normal,37,34,78
+b46cedcb-3b3e-4329-84c7-3a71e4e2c823,2026-11-03,Clínica Dental Moratalaz,"Calle Hacienda de Pavones 55, Madrid",40.408727,-3.640852,Carlos Ruiz,Cambio lámpara LED,28,Urgente,10,8,36
+94cf8572-e3b7-4e0d-a56a-20a22560eb1b,2026-11-03,Clínica Argüelles,"Calle Marqués de Urquijo 12, Madrid",40.432031,-3.718574,Marta López,Revisión general equipo,35,Normal,26,26,61
+a273c65f-73d3-4bc0-97cb-e1545bf0494a,2026-11-03,Dental Salamanca,"Calle Velázquez 68, Madrid",40.431396,-3.681046,Marta López,Reparación unidad de aspiración,51,Normal,20,15,66
+b79fab77-f7f1-406d-9bb2-3fb90ce9efb9,2026-11-03,Dental Center Atocha,"Ronda de Atocha 10, Madrid",40.405232,-3.693488,Marta López,Cambio turbina,51,Urgente,29,31,82
+92ea8486-4e7d-42b8-adeb-e4440aa7b529,2026-11-03,OdontoSalud Retiro,"Calle Ibiza 35, Madrid",40.42006,-3.67151,Javier García,Cambio turbina,44,Normal,40,40,84
+9dbaf26e-dec3-4425-a926-5ead804dfe5d,2026-11-03,Sonríe Getafe,"Calle Madrid 20, Getafe",40.307596,-3.731313,Javier García,Revisión general equipo,36,Urgente,22,26,62
+ed0b67cf-20e5-4415-a50d-fe9eb09bbae0,2026-11-03,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.435353,-3.81508,Ana Fernández,Cambio turbina,47,Normal,31,26,73
+95c080f3-0f46-450d-bb9f-9306b3c1c816,2026-11-03,Dental Alcobendas,"Paseo de la Chopera 5, Alcobendas",40.53227,-3.643874,Ana Fernández,Mantenimiento sillón,35,Normal,13,15,50
+bf20b008-9a71-4a7d-b1ba-afb918a6c187,2026-11-03,Dental Majadahonda,"Calle Gran Vía 10, Majadahonda",40.471857,-3.873471,Ana Fernández,Instalación RX digital,87,Normal,27,37,124
+045d973e-afe6-4b85-bad4-2de708b346f1,2026-11-04,Sonríe Dental,"Calle Alcalá 200, Madrid",40.429694,-3.660132,Carlos Ruiz,Mantenimiento sillón,38,Normal,37,43,81
+1009ffef-0abb-461e-bd2e-6f2ba72e0ebc,2026-11-04,Sonríe Getafe,"Calle Madrid 20, Getafe",40.306995,-3.733239,Carlos Ruiz,Revisión compresor,28,Normal,31,29,57
+b0822a5d-11d0-4294-a0f7-4af70f2fbd84,2026-11-04,Denti Salud Vallecas,"Av. de la Albufera 100, Madrid",40.395999,-3.658307,Carlos Ruiz,Cambio lámpara LED,24,Normal,27,36,60
+ce23a143-384d-4beb-8cd4-9f312530f2a5,2026-11-04,Clínica Tres Cantos,"Av. de los Labradores 2, Tres Cantos",40.600626,-3.708075,Marta López,Revisión compresor,27,Urgente,25,25,52
+484fa026-0dbc-4f33-af5a-e691b55a1ba1,2026-11-04,Dental Salamanca,"Calle Velázquez 68, Madrid",40.430061,-3.679864,Marta López,Revisión general equipo,31,Normal,10,17,48
+b79204e9-9ad5-4da1-a451-adc4f4d71a35,2026-11-04,Clínica Sonrisa Plus,"Av. de América 23, Madrid",40.436619,-3.668813,Marta López,Cambio lámpara LED,29,Normal,45,55,84
+cd50d3dc-a9a1-44ab-b38c-be9948928984,2026-11-04,OdontoPlus Leganés,"Calle Real 50, Leganés",40.326228,-3.763969,Javier García,Revisión compresor,35,Normal,40,40,75
+17d5285e-147c-4aec-9e05-b2bcd5b01b4d,2026-11-04,Clínica Tres Cantos,"Av. de los Labradores 2, Tres Cantos",40.59948,-3.706439,Javier García,Calibración autoclave,57,Normal,25,32,89
+c2001b49-8914-4f6b-96da-8afba6cc26f9,2026-11-04,OdontoPlus Leganés,"Calle Real 50, Leganés",40.329739,-3.765183,Ana Fernández,Cambio turbina,53,Normal,43,48,101
+a2dbf744-7666-4cce-b98b-d1f5da7c6c15,2026-11-04,Clínica Sonrisa Plus,"Av. de América 23, Madrid",40.437829,-3.666284,Ana Fernández,Instalación RX digital,92,Normal,18,22,114
+c0977d7d-d3b3-4d8a-870d-224821e5b680,2026-11-05,Dental Chamberí,"Calle Eloy Gonzalo 17, Madrid",40.43353,-3.702604,Carlos Ruiz,Cambio turbina,42,Normal,42,45,87
+c21c88be-11ed-48de-b64d-adb16e0c705f,2026-11-05,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.436335,-3.813186,Carlos Ruiz,Cambio turbina,47,Normal,20,29,76
+c2c31377-1327-4549-9bc2-bc232db346a4,2026-11-05,Clínica Tres Cantos,"Av. de los Labradores 2, Tres Cantos",40.600089,-3.707581,Marta López,Cambio turbina,44,Normal,16,15,59
+dc503917-b7c8-485a-9d41-408c30d6c3e2,2026-11-05,Dental Center Atocha,"Ronda de Atocha 10, Madrid",40.406004,-3.693367,Marta López,Instalación RX digital,91,Normal,26,36,127
+124d9d1b-fcc2-495f-9a52-f09a6004daa1,2026-11-05,OdontoSalud Retiro,"Calle Ibiza 35, Madrid",40.419646,-3.673233,Javier García,Reparación unidad de aspiración,46,Normal,18,21,67
+b70eafcc-ae70-45e0-9db3-974e680ad26a,2026-11-05,Denti Salud Vallecas,"Av. de la Albufera 100, Madrid",40.398338,-3.65967,Javier García,Revisión general equipo,30,Normal,19,15,45
+410dedbd-e6a6-43ac-8d8f-9806766aa7d1,2026-11-05,Denti Salud Vallecas,"Av. de la Albufera 100, Madrid",40.39584,-3.661002,Ana Fernández,Revisión compresor,34,Normal,12,18,52
+20ad6132-83d1-4b65-b195-f0bb063e86d3,2026-11-05,Clínica DentAll,"Calle Bravo Murillo 150, Madrid",40.454703,-3.704053,Ana Fernández,Cambio turbina,51,Normal,36,35,86
+d5848325-dfd3-4b55-8bf3-eacc0952b0b9,2026-11-06,Centro Dental Gran Vía,"Gran Vía 42, Madrid",40.422209,-3.705544,Carlos Ruiz,Revisión compresor,30,Normal,31,39,69
+e5a1d25d-dea1-468d-827a-8fdf43abbddc,2026-11-06,Denti Salud Vallecas,"Av. de la Albufera 100, Madrid",40.398489,-3.658566,Carlos Ruiz,Mantenimiento sillón,43,Normal,16,23,66
+1e41fd8d-d7ba-417f-b708-57ae26b703c4,2026-11-06,Clínica DentaVida,"Paseo de la Castellana 95, Madrid",40.449095,-3.693227,Marta López,Instalación RX digital,94,Urgente,24,26,120
+21438d0d-baf9-4949-a15a-ba1e3bc4a5e8,2026-11-06,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.435566,-3.814401,Marta López,Instalación RX digital,93,Urgente,27,33,126
+0af1438a-3dbf-4f8f-a007-b72fdaaff299,2026-11-06,Dental Chamberí,"Calle Eloy Gonzalo 17, Madrid",40.435914,-3.702745,Javier García,Calibración autoclave,63,Normal,37,43,106
+7b8a2258-2b4c-4cf4-98a9-d4ec8359c102,2026-11-06,Dental Salamanca,"Calle Velázquez 68, Madrid",40.429178,-3.681256,Javier García,Cambio turbina,52,Urgente,22,25,77
+7bbeb6c9-60bc-4739-a2f0-a1708a37d9ae,2026-11-06,OdontoExpert,"Calle Princesa 25, Madrid",40.429654,-3.718501,Javier García,Mantenimiento sillón,46,Normal,31,36,82
+a6391e12-89e9-47a2-bed0-5690ec059e27,2026-11-06,Dental Alcobendas,"Paseo de la Chopera 5, Alcobendas",40.532767,-3.64134,Ana Fernández,Instalación RX digital,97,Normal,45,44,141
+aaad6fa9-182d-46fc-89b2-64b530f8fcee,2026-11-06,Dental Center Atocha,"Ronda de Atocha 10, Madrid",40.407192,-3.696998,Ana Fernández,Revisión general equipo,35,Normal,29,36,71
+dda0cf2a-4095-4b4c-ad47-85553111903a,2026-11-06,Denti Salud Vallecas,"Av. de la Albufera 100, Madrid",40.396767,-3.659297,Ana Fernández,Reparación unidad de aspiración,51,Normal,30,39,90
+47f8e9ac-84b5-4fae-9d71-6d725ea0f77e,2026-11-09,Centro Dental Gran Vía,"Gran Vía 42, Madrid",40.419899,-3.708203,Carlos Ruiz,Instalación RX digital,87,Urgente,25,29,116
+d0b75bbe-50df-4095-bd46-d51e928a6903,2026-11-09,OdontoSalud Retiro,"Calle Ibiza 35, Madrid",40.420822,-3.671455,Carlos Ruiz,Revisión compresor,26,Normal,40,37,63
+f00aa665-e1e1-4697-9f12-b6bd0a4397f2,2026-11-09,Dental Center Atocha,"Ronda de Atocha 10, Madrid",40.407624,-3.696978,Carlos Ruiz,Mantenimiento sillón,47,Normal,25,24,71
+52bd798f-453a-4186-8b1b-ed7c063b86f4,2026-11-09,Denti Salud Vallecas,"Av. de la Albufera 100, Madrid",40.396826,-3.658794,Marta López,Calibración autoclave,69,Normal,25,23,92
+af0974a9-f0b8-441e-9f2f-33580b7f850e,2026-11-09,Sonríe Dental,"Calle Alcalá 200, Madrid",40.431322,-3.659809,Marta López,Instalación RX digital,99,Normal,42,50,149
+48597b35-6aeb-4e5f-8981-122cfe4ccd3e,2026-11-09,Sonríe Getafe,"Calle Madrid 20, Getafe",40.308507,-3.732902,Javier García,Reparación unidad de aspiración,52,Urgente,27,37,89
+42b13bc7-d7f4-407a-9e24-fcd96515a472,2026-11-09,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.436572,-3.815678,Javier García,Cambio turbina,49,Normal,31,36,85
+a3b73f71-c586-4142-9cfd-003b6dfc1fd8,2026-11-09,Sonríe Dental,"Calle Alcalá 200, Madrid",40.43017,-3.660337,Ana Fernández,Calibración autoclave,61,Normal,36,41,102
+519f7459-c528-4bb3-95f7-6190d090edf8,2026-11-09,Clínica Dental Moratalaz,"Calle Hacienda de Pavones 55, Madrid",40.407908,-3.639229,Ana Fernández,Mantenimiento sillón,48,Normal,11,18,66
+50da506f-bc8c-4a3b-bbf7-4c813f06f055,2026-11-10,Clínica Dental Moratalaz,"Calle Hacienda de Pavones 55, Madrid",40.406116,-3.641655,Carlos Ruiz,Mantenimiento sillón,50,Normal,37,47,97
+b94b9038-9751-4c53-aab9-0ff605cc295e,2026-11-10,Denti Salud Vallecas,"Av. de la Albufera 100, Madrid",40.398628,-3.659632,Carlos Ruiz,Revisión general equipo,35,Urgente,18,13,48
+69ea21ab-f359-4cd9-b643-f7cf332c2ee5,2026-11-10,Clínica Tres Cantos,"Av. de los Labradores 2, Tres Cantos",40.599727,-3.708959,Carlos Ruiz,Revisión compresor,27,Normal,18,27,54
+15ceb9f9-34ab-4fcd-b498-313be0d0ab29,2026-11-10,Clínica DentaVida,"Paseo de la Castellana 95, Madrid",40.45234,-3.692119,Marta López,Instalación RX digital,97,Normal,36,39,136
+7dd8bcbf-eda3-49ed-a105-060ae9e039d8,2026-11-10,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.436017,-3.812202,Marta López,Revisión compresor,36,Normal,14,10,46
+93ca682d-d065-4cbe-8cd7-9b510c2f11ee,2026-11-10,Clínica Argüelles,"Calle Marqués de Urquijo 12, Madrid",40.431894,-3.718542,Marta López,Mantenimiento sillón,35,Normal,25,24,59
+04b1cb05-2e28-4ae1-9182-9dfeb2198ce5,2026-11-10,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.436859,-3.815568,Javier García,Instalación RX digital,90,Normal,17,17,107
+fa917789-407e-408f-82c6-868efb9f36df,2026-11-10,OdontoExpert,"Calle Princesa 25, Madrid",40.430766,-3.718207,Javier García,Revisión compresor,34,Normal,34,41,75
+809f3a80-6dcb-48cc-b3ca-6357530dd7a1,2026-11-10,Dental Salamanca,"Calle Velázquez 68, Madrid",40.429276,-3.68041,Ana Fernández,Cambio turbina,41,Normal,37,43,84
+a6e08284-825a-4a73-a11e-de1426727b68,2026-11-10,Dental Center Atocha,"Ronda de Atocha 10, Madrid",40.408843,-3.694458,Ana Fernández,Revisión compresor,38,Urgente,16,24,62
+ea28c1da-c9cf-42fd-9344-f990bd5ce049,2026-11-11,Clínica DentAll,"Calle Bravo Murillo 150, Madrid",40.454407,-3.701677,Carlos Ruiz,Reparación unidad de aspiración,60,Normal,27,32,92
+9683e681-f23a-4502-9414-29c376575e27,2026-11-11,Denti Salud Vallecas,"Av. de la Albufera 100, Madrid",40.397279,-3.659327,Carlos Ruiz,Cambio turbina,48,Urgente,25,34,82
+abe282dc-10b1-47da-a087-d61f2d6c5767,2026-11-11,Centro Dental Gran Vía,"Gran Vía 42, Madrid",40.42095,-3.707581,Carlos Ruiz,Instalación RX digital,85,Normal,30,30,115
+701c7cda-18c8-4487-8473-e191c0aa0aeb,2026-11-11,Clínica Argüelles,"Calle Marqués de Urquijo 12, Madrid",40.432221,-3.718039,Marta López,Revisión compresor,31,Normal,36,46,77
+91e2ec27-d95c-44cf-8b1c-bfa131df2c88,2026-11-11,OdontoExpert,"Calle Princesa 25, Madrid",40.428177,-3.717382,Marta López,Cambio lámpara LED,35,Normal,11,8,43
+4e0c1c64-e633-40d4-8e66-494adc49c8eb,2026-11-11,OdontoPlus Leganés,"Calle Real 50, Leganés",40.328214,-3.764625,Marta López,Mantenimiento sillón,44,Normal,33,43,87
+55825bcf-5e5a-4779-821a-291359207992,2026-11-11,DentalPro Moncloa,"Calle Isaac Peral 8, Madrid",40.434478,-3.724857,Javier García,Reparación unidad de aspiración,53,Normal,22,27,80
+ab135c70-50e1-44bf-817d-acce8871b75f,2026-11-11,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.435898,-3.812094,Javier García,Calibración autoclave,61,Normal,40,43,104
+e548058e-11fa-45d8-b8de-27bced45a9ed,2026-11-11,OdontoExpert,"Calle Princesa 25, Madrid",40.428444,-3.717791,Javier García,Reparación unidad de aspiración,48,Urgente,28,30,78
+d74738f4-c58a-4bbe-ae98-6db765e8c173,2026-11-11,OdontoExpert,"Calle Princesa 25, Madrid",40.42741,-3.718951,Ana Fernández,Revisión compresor,34,Normal,18,28,62
+0b26e12b-f55f-4bb6-9e27-da833475cf88,2026-11-11,Clínica Sonrisa Plus,"Av. de América 23, Madrid",40.439862,-3.66899,Ana Fernández,Reparación unidad de aspiración,60,Normal,31,31,91
+c4d01b50-26c9-4c00-9b8c-a5610e30f6f9,2026-11-12,Dental Salamanca,"Calle Velázquez 68, Madrid",40.429597,-3.680749,Carlos Ruiz,Cambio lámpara LED,22,Normal,13,12,34
+1bf9bb58-254a-4410-8c34-a8d7f5d8d7dc,2026-11-12,OdontoSalud Retiro,"Calle Ibiza 35, Madrid",40.421425,-3.671837,Carlos Ruiz,Reparación unidad de aspiración,47,Urgente,17,25,72
+f72a1bd3-589c-4eba-84ed-dfb46c003555,2026-11-12,Clínica Dental Moratalaz,"Calle Hacienda de Pavones 55, Madrid",40.409441,-3.63904,Carlos Ruiz,Mantenimiento sillón,47,Normal,38,42,89
+72093e38-4134-4e85-a005-a5af8ae224b8,2026-11-12,OdontoPlus Leganés,"Calle Real 50, Leganés",40.326959,-3.763792,Marta López,Mantenimiento sillón,41,Normal,15,15,56
+4b14a23d-d6d3-4895-b8fc-f53ce60bac8f,2026-11-12,Clínica Sonrisa Plus,"Av. de América 23, Madrid",40.436131,-3.668848,Marta López,Calibración autoclave,55,Normal,40,44,99
+9e181229-4f31-4693-8a87-45792b58f853,2026-11-12,Dental Salamanca,"Calle Velázquez 68, Madrid",40.432151,-3.6805,Marta López,Reparación unidad de aspiración,59,Normal,24,27,86
+b5bf2b1d-63a3-44fe-a457-b6b68d49845c,2026-11-12,Denti Salud Vallecas,"Av. de la Albufera 100, Madrid",40.395239,-3.658829,Javier García,Mantenimiento sillón,39,Urgente,19,16,55
+11754ea0-af2f-4322-9899-221dcef55f28,2026-11-12,Dental Salamanca,"Calle Velázquez 68, Madrid",40.432771,-3.680998,Javier García,Reparación unidad de aspiración,59,Normal,29,36,95
+3193ac2f-34f7-4433-84b8-e6b3496a6bde,2026-11-12,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.433916,-3.813303,Ana Fernández,Revisión general equipo,40,Normal,11,8,48
+ea132bdb-df5d-4034-9046-a2e3f38f5a17,2026-11-12,OdontoSalud Retiro,"Calle Ibiza 35, Madrid",40.421076,-3.673231,Ana Fernández,Revisión compresor,33,Normal,21,31,64
+f6b4add4-5423-47ca-8268-38b24a5f1de9,2026-11-12,Clínica Sonrisa Plus,"Av. de América 23, Madrid",40.439876,-3.66812,Ana Fernández,Reparación unidad de aspiración,50,Urgente,37,47,97
+445020fc-c132-4b62-8f60-826d5d70431f,2026-11-13,Clínica Argüelles,"Calle Marqués de Urquijo 12, Madrid",40.43265,-3.717398,Carlos Ruiz,Calibración autoclave,65,Normal,41,45,110
+3426325e-536d-4d64-9638-87ff891f52db,2026-11-13,Dental Majadahonda,"Calle Gran Vía 10, Majadahonda",40.471464,-3.87091,Carlos Ruiz,Revisión compresor,39,Normal,26,31,70
+df7ad79a-28cd-4015-9848-fd7e09ecc2af,2026-11-13,Dental Salamanca,"Calle Velázquez 68, Madrid",40.431491,-3.681006,Carlos Ruiz,Revisión compresor,39,Normal,22,28,67
+e9eeac5c-3217-4b3f-beb3-fe02643d508a,2026-11-13,Clínica Sonrisa Plus,"Av. de América 23, Madrid",40.436115,-3.66748,Marta López,Calibración autoclave,64,Normal,41,39,103
+009e19ad-5851-4f6d-a3e8-105f00073b8a,2026-11-13,Clínica DentaVida,"Paseo de la Castellana 95, Madrid",40.449373,-3.690031,Marta López,Mantenimiento sillón,40,Normal,10,18,58
+d6026a97-d315-47ad-a1c6-7861aa40f884,2026-11-13,OdontoExpert,"Calle Princesa 25, Madrid",40.430731,-3.717833,Marta López,Cambio turbina,54,Urgente,19,29,83
+af8200d6-5ef5-4788-a90f-f07e0c67b3f0,2026-11-13,Denti Salud Vallecas,"Av. de la Albufera 100, Madrid",40.398687,-3.659967,Javier García,Mantenimiento sillón,49,Normal,34,35,84
+45611730-e99e-4f22-9aa7-80a5112c1bc1,2026-11-13,Sonríe Getafe,"Calle Madrid 20, Getafe",40.309737,-3.731969,Javier García,Calibración autoclave,57,Normal,36,41,98
+e10adb62-7419-41ca-80da-4aee025fecce,2026-11-13,OdontoPlus Leganés,"Calle Real 50, Leganés",40.327786,-3.764063,Javier García,Revisión compresor,34,Normal,41,40,74
+4059ade4-b486-43e7-8bb6-b17a6681aaf0,2026-11-13,Clínica Tres Cantos,"Av. de los Labradores 2, Tres Cantos",40.599934,-3.706898,Ana Fernández,Cambio lámpara LED,30,Urgente,25,32,62
+206e44c1-2ed8-4011-b21c-b1bc1f4075b2,2026-11-13,Dental Majadahonda,"Calle Gran Vía 10, Majadahonda",40.474954,-3.87083,Ana Fernández,Revisión compresor,35,Normal,34,41,76
+044c2a4d-6ca0-41ee-b0a9-fe153e78b368,2026-11-13,Clínica Dental Moratalaz,"Calle Hacienda de Pavones 55, Madrid",40.409479,-3.639503,Ana Fernández,Calibración autoclave,70,Urgente,18,23,93
+22ad3cab-0bbd-4f14-99ae-986e6a177cd3,2026-11-16,Dental Salamanca,"Calle Velázquez 68, Madrid",40.430878,-3.679123,Carlos Ruiz,Revisión compresor,29,Normal,19,16,45
+d109f9e0-9488-44e5-9737-cb1164fabf93,2026-11-16,Dental Alcobendas,"Paseo de la Chopera 5, Alcobendas",40.535817,-3.641493,Carlos Ruiz,Instalación RX digital,97,Normal,31,38,135
+6c0b6b6a-3f44-4c9a-a2d5-b33b80a8b324,2026-11-16,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.43699,-3.813013,Carlos Ruiz,Cambio lámpara LED,21,Normal,25,29,50
+cd7c3821-b1de-4fb7-ad5d-d9853b74bd18,2026-11-16,Dental Salamanca,"Calle Velázquez 68, Madrid",40.432185,-3.681827,Marta López,Calibración autoclave,64,Urgente,12,17,81
+456a57c4-a127-4c0f-a0c9-de385f3dc543,2026-11-16,Dental Majadahonda,"Calle Gran Vía 10, Majadahonda",40.473264,-3.87083,Marta López,Instalación RX digital,98,Normal,43,51,149
+401b6c99-a328-4409-aa4a-724064159efc,2026-11-16,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.434991,-3.813667,Marta López,Calibración autoclave,60,Normal,34,36,96
+c5b0c80c-bca8-4a4b-b31b-7cb137b71a8d,2026-11-16,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.43571,-3.815368,Javier García,Cambio lámpara LED,28,Normal,39,43,71
+84563691-fb40-411e-8311-5cf22c986e27,2026-11-16,OdontoExpert,"Calle Princesa 25, Madrid",40.429761,-3.717173,Javier García,Cambio lámpara LED,31,Urgente,29,37,68
+fb02bf1d-969b-4418-a860-e8da0c0fc702,2026-11-16,Clínica DentaVida,"Paseo de la Castellana 95, Madrid",40.452971,-3.692819,Ana Fernández,Cambio turbina,47,Normal,32,36,83
+18a0462e-b535-4990-8ea2-88cec5f3cb05,2026-11-16,Clínica Dental Moratalaz,"Calle Hacienda de Pavones 55, Madrid",40.409331,-3.639388,Ana Fernández,Revisión general equipo,38,Normal,13,23,61
+715898e3-5654-483b-9d80-a0259ecee222,2026-11-16,Sonríe Getafe,"Calle Madrid 20, Getafe",40.308711,-3.731116,Ana Fernández,Mantenimiento sillón,46,Normal,22,25,71
+aef00169-9b87-4f62-b374-39b3adfe05df,2026-11-17,Dental Salamanca,"Calle Velázquez 68, Madrid",40.429361,-3.68182,Carlos Ruiz,Reparación unidad de aspiración,59,Normal,33,32,91
+029d2e91-ff26-47d9-81c0-1e66989366fb,2026-11-17,Clínica Sonrisa Plus,"Av. de América 23, Madrid",40.438123,-3.666346,Carlos Ruiz,Revisión general equipo,35,Normal,44,50,85
+840c0cea-e5ed-4b49-abe1-9a2dcb5dcf68,2026-11-17,OdontoExpert,"Calle Princesa 25, Madrid",40.427563,-3.715134,Marta López,Reparación unidad de aspiración,55,Urgente,39,36,91
+7063e203-08f0-43bf-a975-a9b63af2d2c4,2026-11-17,Sonríe Getafe,"Calle Madrid 20, Getafe",40.307058,-3.733506,Marta López,Revisión general equipo,41,Normal,35,30,71
+168c2e53-ee00-4bb5-b386-4269151303d2,2026-11-17,OdontoExpert,"Calle Princesa 25, Madrid",40.429478,-3.715227,Javier García,Instalación RX digital,88,Normal,40,35,123
+b5370436-fbc0-4f71-add1-dde69fa393a3,2026-11-17,OdontoPlus Leganés,"Calle Real 50, Leganés",40.328597,-3.765533,Javier García,Instalación RX digital,92,Normal,39,43,135
+56297b4b-a502-46df-ad1f-e864aa52a67a,2026-11-17,Clínica Dental Moratalaz,"Calle Hacienda de Pavones 55, Madrid",40.406389,-3.639451,Javier García,Revisión compresor,26,Normal,41,39,65
+b6f3f1b8-0ff2-4f69-bdc2-acb3d8f652a5,2026-11-17,Clínica Dental Moratalaz,"Calle Hacienda de Pavones 55, Madrid",40.40862,-3.639665,Ana Fernández,Instalación RX digital,98,Normal,19,27,125
+73f0eedc-73fd-436e-a2b1-a2ea81aef2f2,2026-11-17,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.434774,-3.812198,Ana Fernández,Revisión general equipo,38,Normal,33,34,72
+395b6809-5df5-4a8a-b5be-8a52e46c9eef,2026-11-18,Dental Salamanca,"Calle Velázquez 68, Madrid",40.432796,-3.679703,Carlos Ruiz,Instalación RX digital,86,Normal,22,20,106
+47b2cfd7-e15b-456d-bdb4-b2c32cec4689,2026-11-18,DentalPro Moncloa,"Calle Isaac Peral 8, Madrid",40.437147,-3.726026,Carlos Ruiz,Cambio turbina,46,Normal,11,7,53
+c4d7d76f-5535-4f6c-b6f2-bb59e26947c3,2026-11-18,Clínica Tres Cantos,"Av. de los Labradores 2, Tres Cantos",40.601346,-3.706748,Carlos Ruiz,Calibración autoclave,61,Normal,45,46,107
+4bdbbda6-6d03-4f7e-80c7-40a1bae90aa3,2026-11-18,Clínica Argüelles,"Calle Marqués de Urquijo 12, Madrid",40.432161,-3.715806,Marta López,Revisión compresor,33,Urgente,19,18,51
+49587fb3-f837-4799-af0b-7e25e7901c09,2026-11-18,Clínica DentAll,"Calle Bravo Murillo 150, Madrid",40.453355,-3.704937,Marta López,Cambio turbina,40,Normal,32,34,74
+1501ed69-ac3e-41a4-a4b5-7e60edb320e3,2026-11-18,Clínica Sonrisa Plus,"Av. de América 23, Madrid",40.437808,-3.669114,Javier García,Cambio turbina,42,Normal,33,31,73
+24f55b32-d258-4dfb-a34c-c5754351d3c4,2026-11-18,Clínica DentAll,"Calle Bravo Murillo 150, Madrid",40.454994,-3.701611,Javier García,Revisión compresor,34,Normal,11,7,41
+edc13d76-c16c-4de7-aa46-f49dd6a86847,2026-11-18,Denti Salud Vallecas,"Av. de la Albufera 100, Madrid",40.398597,-3.660712,Javier García,Revisión general equipo,33,Normal,38,35,68
+167314b5-76ce-4317-a266-35cf1de2e4dc,2026-11-18,OdontoSalud Retiro,"Calle Ibiza 35, Madrid",40.420815,-3.672578,Ana Fernández,Reparación unidad de aspiración,55,Normal,43,47,102
+2bf7f463-ebd9-41b8-96db-5244179309cb,2026-11-18,Clínica DentAll,"Calle Bravo Murillo 150, Madrid",40.45272,-3.701448,Ana Fernández,Cambio turbina,43,Urgente,45,46,89
+47f7276b-def2-4c82-acf4-e8adeb6bad03,2026-11-19,Clínica Argüelles,"Calle Marqués de Urquijo 12, Madrid",40.431497,-3.718389,Carlos Ruiz,Revisión general equipo,33,Normal,30,33,66
+b6b5d248-d706-4654-8b3e-8737355c0a7d,2026-11-19,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.434728,-3.813022,Carlos Ruiz,Cambio lámpara LED,22,Normal,15,12,34
+562a19ce-d027-4a8a-a028-31361e5887d5,2026-11-19,Clínica Dental Moratalaz,"Calle Hacienda de Pavones 55, Madrid",40.40868,-3.641357,Carlos Ruiz,Instalación RX digital,89,Normal,45,50,139
+7c515d1f-8581-4af5-9406-817796319daa,2026-11-19,Clínica Sonrisa Plus,"Av. de América 23, Madrid",40.438627,-3.669103,Marta López,Instalación RX digital,88,Normal,23,22,110
+e8d2176b-e661-4414-b38f-3154dc1932e7,2026-11-19,Dental Center Atocha,"Ronda de Atocha 10, Madrid",40.40805,-3.694704,Marta López,Cambio turbina,51,Urgente,33,31,82
+094ce0b7-20c2-4c2c-9602-d3465a8c56b3,2026-11-19,OdontoPlus Leganés,"Calle Real 50, Leganés",40.326722,-3.763189,Marta López,Revisión general equipo,30,Normal,27,22,52
+3bc35aba-6923-4228-a6e3-51cc2793f65b,2026-11-19,Clínica Argüelles,"Calle Marqués de Urquijo 12, Madrid",40.430567,-3.716467,Javier García,Calibración autoclave,59,Normal,35,32,91
+488d86e9-9d8c-4d07-85e7-76082021f088,2026-11-19,DentalPro Moncloa,"Calle Isaac Peral 8, Madrid",40.435679,-3.725636,Javier García,Revisión compresor,27,Normal,23,30,57
+675a71e6-9447-4483-a132-8e2a709f697b,2026-11-19,Dental Chamberí,"Calle Eloy Gonzalo 17, Madrid",40.433622,-3.700982,Javier García,Instalación RX digital,94,Normal,15,11,105
+94e67cdc-edf9-46a9-8196-ade0e0072618,2026-11-19,OdontoSalud Retiro,"Calle Ibiza 35, Madrid",40.420093,-3.67198,Ana Fernández,Cambio lámpara LED,33,Normal,38,46,79
+e85d53f7-53b8-4b81-b875-132c86afe4ec,2026-11-19,OdontoExpert,"Calle Princesa 25, Madrid",40.429108,-3.717766,Ana Fernández,Cambio turbina,51,Normal,28,38,89
+76a5e17c-526b-471b-b077-5e142443fb36,2026-11-20,Clínica Dental Moratalaz,"Calle Hacienda de Pavones 55, Madrid",40.409057,-3.641842,Carlos Ruiz,Revisión compresor,31,Normal,23,22,53
+046a037a-bce6-4c61-a5b7-57d456781287,2026-11-20,Clínica Sonrisa Plus,"Av. de América 23, Madrid",40.436517,-3.66787,Carlos Ruiz,Cambio turbina,40,Normal,37,37,77
+9dfb88d4-551c-42f5-b828-1b385f64dd09,2026-11-20,Dental Alcobendas,"Paseo de la Chopera 5, Alcobendas",40.532075,-3.640315,Marta López,Instalación RX digital,87,Normal,12,20,107
+a7ecaa2e-eef4-4c06-8065-c2d8878d87cb,2026-11-20,Clínica Tres Cantos,"Av. de los Labradores 2, Tres Cantos",40.599461,-3.709917,Marta López,Instalación RX digital,98,Normal,36,40,138
+2ea01c81-3cdb-4d22-b8a3-9514414cf498,2026-11-20,Centro Dental Gran Vía,"Gran Vía 42, Madrid",40.421355,-3.706904,Javier García,Cambio turbina,53,Urgente,25,33,86
+35861007-9bdc-4c65-acef-2a53c2720afa,2026-11-20,Dental Studio Pozuelo,"Av. de Europa 15, Pozuelo de Alarcón",40.436116,-3.815694,Javier García,Revisión general equipo,39,Normal,24,29,68
+c362e56e-e852-42f5-a8d0-28b8e80f18b4,2026-11-20,DentalPro Moncloa,"Calle Isaac Peral 8, Madrid",40.43691,-3.723724,Javier García,Cambio turbina,46,Urgente,32,38,84
+292cb50a-eaff-49e8-a18b-36f969b5f4ba,2026-11-20,Sonríe Dental,"Calle Alcalá 200, Madrid",40.428709,-3.658909,Ana Fernández,Calibración autoclave,63,Normal,19,16,79
+181b91c0-cb59-4700-89ac-a6e319a1537e,2026-11-20,Dental Salamanca,"Calle Velázquez 68, Madrid",40.432457,-3.680491,Ana Fernández,Cambio lámpara LED,34,Normal,38,43,77
