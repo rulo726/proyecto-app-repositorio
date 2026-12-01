@@ -1,0 +1,10 @@
+{
+  "target": "tiempo_traslado_real_min",
+  "modelo": "RandomForestRegressor",
+  "division": "80/20",
+  "random_state": 42,
+  "registros_entrenamiento": 121,
+  "registros_prueba": 31,
+  "mae_modelo_minutos": 4.02,
+  "mae_media_ingenua_minutos": 9.06
+}
