@@ -7,6 +7,7 @@ import { ConfigPanel } from './components/ConfigPanel.js';
 import { ClinicManager } from './components/ClinicManager.js';
 import { MapView } from './components/MapView.js';
 import { ItineraryPanel } from './components/ItineraryPanel.js';
+import { PredictionPanel } from './components/PredictionPanel.js';
 import { SupabasePanel } from './components/SupabasePanel.js';
 
 import { SAMPLE_SCENARIO } from './services/geocoder.js';
@@ -265,6 +266,8 @@ function App() {
             onSelectTechId=${setSelectedTechId}
             warning=${warning}
           />
+
+          <${PredictionPanel} />
 
           <${SupabasePanel} onAddClinic=${handleAddClinic} />
         </section>

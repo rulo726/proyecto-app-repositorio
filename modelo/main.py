@@ -1,6 +1,7 @@
 """API del modelo de tiempo de traslado."""
 
 import json
+from contextlib import asynccontextmanager
 from pathlib import Path
 
 import joblib
@@ -10,6 +11,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 from pistas import FEATURES, TARGET, preparar
+from servidor_mcp import app_mcp, mcp
 
 BASE_DIR = Path(__file__).resolve().parent
 MODEL_PATH = BASE_DIR / "modelo.joblib"
@@ -19,7 +21,14 @@ pipeline = joblib.load(MODEL_PATH)
 with METRICS_PATH.open("r", encoding="utf-8") as fh:
     metricas = json.load(fh)
 
-app = FastAPI(title="DentalRoute VRP - modelo", version="1.0.0")
+
+@asynccontextmanager
+async def arranque(app):
+    async with mcp.session_manager.run():
+        yield
+
+
+app = FastAPI(title="DentalRoute VRP - modelo", version="1.0.0", lifespan=arranque)
 
 app.add_middleware(
     CORSMiddleware,
@@ -57,3 +66,6 @@ def predict(request: PredictionRequest) -> dict[str, float]:
     row = preparar(raw)
     prediction = float(pipeline.predict(row)[0])
     return {TARGET: round(prediction, 2)}
+
+
+app.mount("/", app_mcp)
