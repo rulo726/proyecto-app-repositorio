@@ -3,3 +3,7 @@ __pycache__/
 *.py[cod]
 
 # Artefactos del modelo generados localmente
+
+# Claves locales: nunca en Git
+.env
+supabase/.env
